@@ -3,8 +3,12 @@
 B.Tech CSE '29 @ BIT Mesra • Competitive Programmer (C++) & Full-Stack / ML Builder
 
 <p>
-  <img src="https://img.shields.io/badge/LeetCode-1908%20Knight%20(Top%204.49%25)-18181b?style=flat-square&logo=leetcode&logoColor=e4e4e7&labelColor=09090b" alt="LeetCode 1908 Knight" />
-  <img src="https://img.shields.io/badge/Codeforces-Pupil-18181b?style=flat-square&logo=codeforces&logoColor=e4e4e7&labelColor=09090b" alt="Codeforces Pupil" />
+  <a href="https://leetcode.com/u/apurva_anand7/">
+    <img src="https://img.shields.io/badge/LeetCode-1908%20Knight%20(Top%204.49%25)-18181b?style=flat-square&logo=leetcode&logoColor=e4e4e7&labelColor=09090b" alt="LeetCode 1908 Knight" />
+  </a>
+  <a href="https://codeforces.com/profile/apurvaanand.bit12">
+    <img src="https://img.shields.io/badge/Codeforces-Pupil-18181b?style=flat-square&logo=codeforces&logoColor=e4e4e7&labelColor=09090b" alt="Codeforces Pupil" />
+  </a>
   <a href="mailto:apurvaanandbit1@gmail.com">
     <img src="https://img.shields.io/badge/Email-apurvaanandbit1%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=e4e4e7&labelColor=09090b" alt="Email" />
   </a>
