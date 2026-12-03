@@ -30,3 +30,13 @@ B.Tech CSE '29 @ BIT Mesra • Competitive Programmer (C++) & Full-Stack / ML Bu
 - **[SHORT-URL](https://github.com/apurvaanandbit1-sys/SHORT-URL)** — Full-stack MVC URL shortener (`Node.js`, `Express`, `MongoDB`, `EJS`) with stateless `httpOnly` JWT auth, `bcryptjs` hashing, and real-time click analytics.
 - **[ci-intelligence-agent](https://github.com/apurvaanandbit1-sys/ci-intelligence-agent)** — Standalone CI/CD intelligence CLI & MCP server (IBM Bob 2.0 Hackathon) featuring SQLite failure memory, coverage gates, and deployment safety guards.
 - **[IntelliSurg-App](https://github.com/apurvaanandbit1-sys/IntelliSurg-App)** — Multi-model post-operative patient monitoring prototype (ANN, RNN, CNN, Fusion AI) served via FastAPI and a Streamlit clinical dashboard.
+
+---
+
+### Problem Solving
+
+<div align="left">
+  <a href="https://leetcode.com/u/apurva_anand7/">
+    <img src="https://leetcard.jacoblin.cool/apurva_anand7?theme=dark&font=Inter&ext=heatmap" alt="Apurva Anand LeetCode Stats" />
+  </a>
+</div>
